@@ -8,7 +8,7 @@ Autor: Soraya Jiménez Amber
 
 Fecha: 14/12/2026
 
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
+![Cultura Digital] !(https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
 
 
 
