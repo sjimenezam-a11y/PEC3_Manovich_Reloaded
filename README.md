@@ -52,6 +52,8 @@ He escollit Instagram perquè és una aplicació que utilitzo habitualment i que
 
 Un dels exemples que trobo més interessants d'aquesta evolució són els Reels, introduïts el 2020. Amb aquesta funció puc gravar vídeos, combinar diferents fragments, afegir música, textos, efectes visuals i ajustar-ne el ritme sense sortir de la mateixa aplicació. 
 
+![Accés a la creació d'un nou Reel i connexió amb Edits, esborranys i plantilles]()
+
 En la meva experiència, una de les coses que més valoro és la facilitat i rapidesa amb què puc preparar un vídeo. Tinc a mà eines per retallar fragments, aplicar càmera lenta, afegir sons, modificar la tipografia o incorporar efectes. Tot està pensat perquè el procés sigui força intuïtiu. 
 
 Si ho comparo amb programes d'edició d'escriptori com Vegas, la diferència és considerable. Vegas ofereix moltes possibilitats, però també té una interfície més complexa, amb nombroses eines que requereixen més coneixements. Amb Movavi, en canvi, el procés em resulta més senzill gràcies a les plantilles i les eines d'edició. Tot i això, Instagram em permet crear i publicar continguts amb molta més agilitat. 
