@@ -52,7 +52,7 @@ He escollit Instagram perquè és una aplicació que utilitzo habitualment i que
 
 Un dels exemples que trobo més interessants d'aquesta evolució són els Reels, introduïts el 2020. Amb aquesta funció puc gravar vídeos, combinar diferents fragments, afegir música, textos, efectes visuals i ajustar-ne el ritme sense sortir de la mateixa aplicació. 
 
-![Accés a la creació d'un nou Reel i connexió amb Edits, esborranys i plantilles](https://github.com/sjimenezam-a11y/PEC3_Manovich_Reloaded/blob/main/IMG_0134.PNG)
+![Accés a la creació d'un nou Reel i connexió amb Edits, esborranys i plantilles]<img src="IMG_0134.PNG" alt="Accés a la creació d'un nou Reel i connexió amb Edits, esborranys i plantilles" width="280">
 
 En la meva experiència, una de les coses que més valoro és la facilitat i rapidesa amb què puc preparar un vídeo. Tinc a mà eines per retallar fragments, aplicar càmera lenta, afegir sons, modificar la tipografia o incorporar efectes. Tot està pensat perquè el procés sigui força intuïtiu. 
 
