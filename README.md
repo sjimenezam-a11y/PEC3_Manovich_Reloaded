@@ -26,7 +26,7 @@ PAC 3 - Manovich Reloaded
 
 He escollit Silhouette Studio Business Edition perquè és un programa que faig servir, em resulta molt intuïtiu i em permet fer creacions molt variades. Quan pensem en Silhouette se sol relacionar només amb les màquines de tall, però les possibilitats van més enllà. És un entorn on puc crear dissenys des de zero, dibuixar, modificar imatges, treballar amb textos, colors i capes, i preparar projectes amb finalitats diverses.  
 
-
+[Capes i composició a Silhouette Studio]
 
 
 
