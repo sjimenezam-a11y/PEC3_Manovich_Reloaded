@@ -56,17 +56,19 @@ Un dels exemples que trobo més interessants d'aquesta evolució són els Reels,
 
 En la meva experiència, una de les coses que més valoro és la facilitat i rapidesa amb què puc preparar un vídeo. Tinc a mà eines per retallar fragments, aplicar càmera lenta, afegir sons, modificar la tipografia o incorporar efectes. Tot està pensat perquè el procés sigui força intuïtiu. 
 
-![Ajust de velocitat, corbes i durada d'un fragment del vídeo](https://github.com/sjimenezam-a11y/PEC3_Manovich_Reloaded/blob/main/IMG_0137.PNG)
+<img src="IMG_0137.PNG" alt="Línia de temps multipista amb clips, àudio, text i eines d'edició" width="280">
 
 Si ho comparo amb programes d'edició d'escriptori com Vegas, la diferència és considerable. Vegas ofereix moltes possibilitats, però també té una interfície més complexa, amb nombroses eines que requereixen més coneixements. Amb Movavi, en canvi, el procés em resulta més senzill gràcies a les plantilles i les eines d'edició. Tot i això, Instagram em permet crear i publicar continguts amb molta més agilitat. 
 
 Aquesta manera de treballar s'ha ampliat amb Edits, una aplicació desenvolupada per Instagram i llançada el 2025. Incorpora eines d'edició més avançades, com una línia de temps, subtítols automàtics, efectes visuals i funcions d'intel·ligència artificial. A més, permet exportar els vídeos o publicar-los directament a Instagram. 
 
-![Accés a la creació d'un nou Reel i connexió amb Edits, esborranys i plantilles]()
+<img src="IMG_0135.PNG" alt="Ajust de velocitat, corbes i durada d'un fragment del vídeo" width="280">
 
 Una altra característica interessant és que no sempre hem de començar una creació des de zero. Amb les plantilles i funcions com Remix, podem reutilitzar continguts d'altres usuaris i transformar-los incorporant les nostres pròpies imatges, sons o interpretacions. Això fa que els vídeos no siguin necessàriament peces tancades, sinó continguts que poden donar lloc a noves creacions. 
 
 També hi intervenen els algoritmes, que personalitzen els vídeos que veiem segons la nostra activitat i les interaccions amb la plataforma. Per tant, el programari no només participa en la creació del contingut, sinó també en la manera com es distribueix i arriba als usuaris. 
+
+<img src="IMG_0138.PNG" alt="Selecció d'àudio suggerit i sincronització amb els clips del Reel" width="280">
 
 Si ho analitzo des de la perspectiva de Lev Manovich, crec que la hibridació no consisteix simplement a afegir música o text a un vídeo, sinó en la manera com totes aquestes tècniques es combinen i canvien la forma de crear continguts. Per exemple, puc gravar un vídeo, editar-lo, sincronitzar-lo amb música, afegir-hi textos i publicar-lo des del mateix mòbil. Però el més interessant és que el procés no acaba quan el publico, perquè altres persones poden interactuar amb el contingut o reutilitzar-lo per crear-ne un de nou. Per a mi, aquesta és la diferència: l'edició audiovisual i la participació social deixen de ser processos separats i passen a formar part d'una mateixa experiència. 
 
