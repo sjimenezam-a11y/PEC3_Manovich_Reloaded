@@ -1,12 +1,12 @@
-# PEC3: Visionando el futuro con las gafas de Manovich 
+# PEC3: Visionant el futur amb les ulleres de Manovich
 
-### Recurso de aprendizaje de Cultura Digital 
-
-
-Autor: Soraya Jiménez Amber 
+### Recurs d'aprenentatge de Cultura Digital 
 
 
-Fecha: 14/12/2026
+Autora: Soraya Jiménez Amber 
+
+
+Data: 14/12/2026
 
 ![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
 
