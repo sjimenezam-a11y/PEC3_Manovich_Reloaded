@@ -72,8 +72,6 @@ També hi intervenen els algoritmes, que personalitzen els vídeos que veiem seg
 
 Si ho analitzo des de la perspectiva de Lev Manovich, crec que la hibridació no consisteix simplement a afegir música o text a un vídeo, sinó en la manera com totes aquestes tècniques es combinen i canvien la forma de crear continguts. Per exemple, puc gravar un vídeo, editar-lo, sincronitzar-lo amb música, afegir-hi textos i publicar-lo des del mateix mòbil. Però el més interessant és que el procés no acaba quan el publico, perquè altres persones poden interactuar amb el contingut o reutilitzar-lo per crear-ne un de nou. Per a mi, aquesta és la diferència: l'edició audiovisual i la participació social deixen de ser processos separats i passen a formar part d'una mateixa experiència. 
 
-<img src="IMG_0138.PNG" alt="Selecció d'àudio suggerit i sincronització amb els clips del Reel" width="280">
-
 A més, aquesta experiència no depèn d'estar davant d'un ordinador. Puc preparar continguts des de qualsevol lloc i publicar-los quan disposi de connexió a internet. 
 
 Des del meu punt de vista, els Reels representen un exemple d'hibridació perquè transformen la manera de crear, compartir i consumir continguts audiovisuals. 
