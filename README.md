@@ -56,9 +56,13 @@ Un dels exemples que trobo més interessants d'aquesta evolució són els Reels,
 
 En la meva experiència, una de les coses que més valoro és la facilitat i rapidesa amb què puc preparar un vídeo. Tinc a mà eines per retallar fragments, aplicar càmera lenta, afegir sons, modificar la tipografia o incorporar efectes. Tot està pensat perquè el procés sigui força intuïtiu. 
 
+![Ajust de velocitat, corbes i durada d'un fragment del vídeo](https://github.com/sjimenezam-a11y/PEC3_Manovich_Reloaded/blob/main/IMG_0137.PNG)
+
 Si ho comparo amb programes d'edició d'escriptori com Vegas, la diferència és considerable. Vegas ofereix moltes possibilitats, però també té una interfície més complexa, amb nombroses eines que requereixen més coneixements. Amb Movavi, en canvi, el procés em resulta més senzill gràcies a les plantilles i les eines d'edició. Tot i això, Instagram em permet crear i publicar continguts amb molta més agilitat. 
 
 Aquesta manera de treballar s'ha ampliat amb Edits, una aplicació desenvolupada per Instagram i llançada el 2025. Incorpora eines d'edició més avançades, com una línia de temps, subtítols automàtics, efectes visuals i funcions d'intel·ligència artificial. A més, permet exportar els vídeos o publicar-los directament a Instagram. 
+
+![Accés a la creació d'un nou Reel i connexió amb Edits, esborranys i plantilles]()
 
 Una altra característica interessant és que no sempre hem de començar una creació des de zero. Amb les plantilles i funcions com Remix, podem reutilitzar continguts d'altres usuaris i transformar-los incorporant les nostres pròpies imatges, sons o interpretacions. Això fa que els vídeos no siguin necessàriament peces tancades, sinó continguts que poden donar lloc a noves creacions. 
 
