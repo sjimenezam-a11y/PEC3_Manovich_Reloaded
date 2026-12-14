@@ -46,10 +46,29 @@ Si relaciono tot això amb el que explica Manovich sobre la hibridació, crec qu
 
 
 
-## Re-descubriendo la hibridacion: Caso 2
+## Redescobrint la hibridació: Cas 2 Cas 2. Instagram (Reels) 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+He escollit Instagram perquè és una aplicació que utilitzo habitualment i que ha canviat molt des dels seus inicis. Quan va aparèixer, la seva funció principal era compartir fotografies, aplicar-hi filtres i publicar-les perquè altres persones les poguessin veure i comentar. Actualment, ofereix moltes més possibilitats, especialment pel que fa a la creació i edició de continguts audiovisuals. 
 
+Un dels exemples que trobo més interessants d'aquesta evolució són els Reels, introduïts el 2020. Amb aquesta funció puc gravar vídeos, combinar diferents fragments, afegir música, textos, efectes visuals i ajustar-ne el ritme sense sortir de la mateixa aplicació. 
+
+En la meva experiència, una de les coses que més valoro és la facilitat i rapidesa amb què puc preparar un vídeo. Tinc a mà eines per retallar fragments, aplicar càmera lenta, afegir sons, modificar la tipografia o incorporar efectes. Tot està pensat perquè el procés sigui força intuïtiu. 
+
+Si ho comparo amb programes d'edició d'escriptori com Vegas, la diferència és considerable. Vegas ofereix moltes possibilitats, però també té una interfície més complexa, amb nombroses eines que requereixen més coneixements. Amb Movavi, en canvi, el procés em resulta més senzill gràcies a les plantilles i les eines d'edició. Tot i això, Instagram em permet crear i publicar continguts amb molta més agilitat. 
+
+Aquesta manera de treballar s'ha ampliat amb Edits, una aplicació desenvolupada per Instagram i llançada el 2025. Incorpora eines d'edició més avançades, com una línia de temps, subtítols automàtics, efectes visuals i funcions d'intel·ligència artificial. A més, permet exportar els vídeos o publicar-los directament a Instagram. 
+
+Una altra característica interessant és que no sempre hem de començar una creació des de zero. Amb les plantilles i funcions com Remix, podem reutilitzar continguts d'altres usuaris i transformar-los incorporant les nostres pròpies imatges, sons o interpretacions. Això fa que els vídeos no siguin necessàriament peces tancades, sinó continguts que poden donar lloc a noves creacions. 
+
+També hi intervenen els algoritmes, que personalitzen els vídeos que veiem segons la nostra activitat i les interaccions amb la plataforma. Per tant, el programari no només participa en la creació del contingut, sinó també en la manera com es distribueix i arriba als usuaris. 
+
+Si ho analitzo des de la perspectiva de Lev Manovich, crec que la hibridació no consisteix simplement a afegir música o text a un vídeo, sinó en la manera com totes aquestes tècniques es combinen i canvien la forma de crear continguts. Per exemple, puc gravar un vídeo, editar-lo, sincronitzar-lo amb música, afegir-hi textos i publicar-lo des del mateix mòbil.Però el més interessant és que el procés no acaba quan el publico, perquè altres persones poden interactuar amb el contingut o reutilitzar-lo per crear-ne un de nou. Per a mi, aquesta és la diferència: l'edició audiovisual i la participació social deixen de ser processos separats i passen a formar part d'una mateixa experiència. 
+
+A més, aquesta experiència no depèn d'estar davant d'un ordinador. Puc preparar continguts des de qualsevol lloc i publicar-los quan disposi de connexió a internet. 
+
+Des del meu punt de vista, els Reels representen un exemple d'hibridació perquè transformen la manera de crear, compartir i consumir continguts audiovisuals. 
+
+A diferència de Silhouette Studio, on la hibridació està més relacionada amb el disseny i la transformació de continguts digitals en diferents resultats, Instagram combina la creació audiovisual amb la comunicació i la participació social. Tot i ser aplicacions molt diferents, totes dues mostren com el programari pot fusionar tècniques que abans funcionaven per separat i generar noves formes de creació. 
 
 ### Referencias y Bibliografía
 
