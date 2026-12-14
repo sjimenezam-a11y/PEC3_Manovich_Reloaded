@@ -36,12 +36,7 @@ Una de les coses que més m'agrada és la facilitat amb què puc transformar una
 
 A més, treballar amb diferents formats d'imatge i disseny (com PNG, JPG, SVG o PDF) fa que els projectes no quedin tancats només en una màquina de tall. Puc aprofitar un mateix disseny per imprimir-lo, dibuixar-lo, aplicar-hi foil o adaptar-lo segons el que necessiti en cada moment, sense començar sempre de zero. També puc combinar diferents tècniques dins d'un mateix projecte, com imprimir amb una impressora convencional o de sublimació, dibuixar amb retoladors, tallar o aplicar efectes decoratius com el foil. A més, puc crear plantilles i puzles, i utilitzar els recursos de la biblioteca, el núvol o la Design Store. 
 
-![Configuració de pàgina i entorn de treball a Silhouette Studio]()
-
-
-
-
-
+![Configuració de pàgina i entorn de treball a Silhouette Studio](https://github.com/sjimenezam-a11y/PEC3_Manovich_Reloaded/blob/main/image%20(1).png)
 
 Des de la meva experiència, prefereixo la versió d'escriptori perquè em resulta més còmoda i tinc més control sobre les eines que no pas amb l'opció mòbil.  
 
