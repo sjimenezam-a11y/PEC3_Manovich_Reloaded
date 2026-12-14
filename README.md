@@ -30,7 +30,7 @@ He escollit Silhouette Studio Business Edition perquè és un programa que faig 
 
 Pel que fa al text, a Silhouette Studio puc escriure directament a l'àrea de treball, utilitzar les fonts instal·lades a l'ordinador o incorporar descàrregues de fonts i dissenys des de la Silhouette Design Store, a més d'ajustar la tipografia o adaptar el text a un traçat segons el que estigui fent.  
 
-![Estil de text i tipografies a Silhouette Studio]()
+![Estil de text i tipografies a Silhouette Studio](https://github.com/sjimenezam-a11y/PEC3_Manovich_Reloaded/blob/main/image%20(3).png)
 
 
 Una de les coses que més m'agrada és la facilitat amb què puc transformar una imatge. Puc partir d'una fotografia, eliminar-ne el fons, obtenir un PNG i convertir la imatge en traçats vectorials editables. A partir d'aquí, puc modificar formes, eliminar elements que no necessito, canviar colors o combinar capes fins a aconseguir el resultat que busco. Això em permet passar d'una imatge de píxels a un disseny vectorial editable sense canviar constantment de programa.  
