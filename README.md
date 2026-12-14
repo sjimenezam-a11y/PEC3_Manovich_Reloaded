@@ -24,19 +24,9 @@ En aquest treball analitzo dos exemples d'aquesta hibridació: Silhouette Studio
 ## Redescobrint la hibridació: Cas 1 Silhouette Studio (Business Edition)
 PAC 3 - Manovich Reloaded 
 
-Autora: Soraya Jiménez Amber 
-
-Introducció 
-
-En el llibre El software toma el mando, Lev Manovich explica com el programari ha anat incorporant i combinant funcions que abans es trobaven separades en eines diferents. Aquest procés d'hibridació ha donat lloc a noves formes de creació, comunicació en l'àmbit digital. 
-
-Actualment, la hibridació és present en moltes de les eines que utilitzem cada dia. Aplicacions que inicialment tenien una funció concreta han anat incorporant noves possibilitats fins a convertir-se en entorns cada vegada més complets. 
-
-En aquest treball analitzo dos exemples d'aquesta hibridació: Silhouette Studio (Business Edition) i Instagram. Tot i que pertanyen a àmbits molt diferents, considero que tots dos són exemples interessants de com el programari ha anat combinant tecnologies i funcionalitats que anteriorment es trobaven separades. 
-
-Cas 1. Silhouette Studio (Business Edition) 
-
 He escollit Silhouette Studio Business Edition perquè és un programa que faig servir, em resulta molt intuïtiu i em permet fer creacions molt variades. Quan pensem en Silhouette se sol relacionar només amb les màquines de tall, però les possibilitats van més enllà. És un entorn on puc crear dissenys des de zero, dibuixar, modificar imatges, treballar amb textos, colors i capes, i preparar projectes amb finalitats diverses.  
+
+
 
 
 
