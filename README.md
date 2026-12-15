@@ -79,9 +79,13 @@ Des del meu punt de vista, els Reels representen un exemple d'hibridació perqu�
 A diferència de Silhouette Studio, on la hibridació està més relacionada amb el disseny i la transformació de continguts digitals en diferents resultats, Instagram combina la creació audiovisual amb la comunicació i la participació social. Tot i ser aplicacions molt diferents, totes dues mostren com el programari pot fusionar tècniques que abans funcionaven per separat i generar noves formes de creació. 
 
 ### Referencias y Bibliografía
+* Instagram. (2020, 5 d'agost). *Presentamos Instagram Reels: Videos cortos para todos*. Informació sobre Instagram. https://about.instagram.com/es-la/blog/announcements/introducing-instagram-reels-announcement
+* Instagram. (s. f.). *Presentamos Edits: crea videos geniales en tu teléfono*. Edits App. https://edits.instagram.com/es-la/blog/edits/
+* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC.
+  
+## Declaració d'ús d'intel·ligència artificial
 
-* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
-
+En la redacció, correcció lingüística en català i maquetació d'aquest apartat del `README.md` s'ha comptat amb l'assistència d'una eina d'intel·ligència artificial com a suport per revisar l'estil, l'estructura i l'organització de les imatges, sota la supervisió i validació final de l'autoria.
 
 ----
 
