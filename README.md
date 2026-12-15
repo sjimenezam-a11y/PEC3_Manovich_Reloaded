@@ -38,11 +38,13 @@ Una de les coses que més m'agrada és la facilitat amb què puc transformar una
 
 A més, treballar amb diferents formats d'imatge i disseny (com PNG, JPG, SVG o PDF) fa que els projectes no quedin tancats només en una màquina de tall. Puc aprofitar un mateix disseny per imprimir-lo, dibuixar-lo, aplicar-hi foil o adaptar-lo segons el que necessiti en cada moment, sense començar sempre de zero. També puc combinar diferents tècniques dins d'un mateix projecte, com imprimir amb una impressora convencional o de sublimació, dibuixar amb retoladors, tallar o aplicar efectes decoratius com el foil. A més, puc crear plantilles i puzles, i utilitzar els recursos de la biblioteca, el núvol o la Design Store. 
 
+També puc utilitzar funcions com Print & Cut, que permet imprimir un disseny i després tallar-lo seguint les marques de registre, o PixScan, que permet treballar amb imatges d'objectes o materials físics dins del programa. Això em permet combinar el disseny digital amb materials reals i continuar modificant o adaptant el projecte.
+
 ![Configuració de pàgina i entorn de treball a Silhouette Studio](https://github.com/sjimenezam-a11y/PEC3_Manovich_Reloaded/blob/main/image%20(1).png)
 
 Des de la meva experiència, prefereixo la versió d'escriptori perquè em resulta més còmoda i tinc més control sobre les eines que no pas amb l'opció mòbil.  
 
-Si relaciono tot això amb el que explica Manovich sobre la hibridació, crec que el més interessant és que no es tracta només de tenir moltes eines disponibles. A Silhouette Studio puc començar treballant amb una fotografia, transformar-la en un vector, modificar-ne els elements i decidir després si vull obtenir un arxiu digital, imprimir-lo o utilitzar-lo per crear alguna cosa física. Per a mi, aquesta manera de combinar diferents tècniques dins d'un mateix treball és el que fa que el programa sigui un bon exemple d'hibridació. 
+Si relaciono tot això amb el que explica Manovich sobre la hibridació, crec que el més interessant és que no es tracta només de tenir moltes eines disponibles. A Silhouette Studio puc començar treballant amb una fotografia, transformar-la en un vector, modificar-ne els elements i decidir després si vull obtenir un arxiu digital, imprimir-lo o utilitzar-lo per crear alguna cosa física. Amb funcions com Print & Cut, puc combinar la impressió amb el tall mitjançant marques de registre, mentre que PixScan em permet incorporar al programa la imatge d'un material físic per treballar-hi digitalment. Per a mi, aquesta manera de combinar diferents tècniques dins d'un mateix treball és el que fa que el programa sigui un bon exemple d'hibridació.
 
 
 
