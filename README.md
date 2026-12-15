@@ -34,7 +34,9 @@ Pel que fa al text, a Silhouette Studio puc escriure directament a l'àrea de tr
 
 ![Estil de text i tipografies a Silhouette Studio](https://github.com/sjimenezam-a11y/PEC3_Manovich_Reloaded/blob/main/image%20(3).png)
 
-Una de les coses que més m'agrada és la facilitat amb què puc transformar una imatge. Puc partir d'una fotografia, eliminar-ne el fons, obtenir un PNG i convertir la imatge en traçats vectorials editables. A partir d'aquí, puc modificar formes, eliminar elements que no necessito, canviar colors o combinar capes fins a aconseguir el resultat que busco. Això em permet passar d'una imatge de píxels a un disseny vectorial editable sense canviar constantment de programa.  
+Una de les coses que més m'agrada és la facilitat amb què puc transformar una imatge. Puc partir d'una fotografia, eliminar-ne el fons, obtenir un PNG i convertir la imatge en traçats vectorials editables. A partir d'aquí, puc modificar formes, eliminar elements que no necessito, canviar colors o combinar capes fins a aconseguir el resultat que busco. Això em permet passar d'una imatge de píxels a un disseny vectorial editable sense canviar de programa.  
+
+<img width="1184" height="777" alt="image" src="https://github.com/user-attachments/assets/67543d66-ac83-4735-a2b8-39867d5deba4" />
 
 A més, treballar amb diferents formats d'imatge i disseny (com PNG, JPG, SVG o PDF) fa que els projectes no quedin tancats només en una màquina de tall. Puc aprofitar un mateix disseny per imprimir-lo, dibuixar-lo, aplicar-hi foil o adaptar-lo segons el que necessiti en cada moment, sense començar sempre de zero. També puc combinar diferents tècniques dins d'un mateix projecte, com imprimir amb una impressora convencional o de sublimació, dibuixar amb retoladors, tallar o aplicar efectes decoratius com el foil. A més, puc crear plantilles i puzles, i utilitzar els recursos de la biblioteca, el núvol o la Design Store. 
 
