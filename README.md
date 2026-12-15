@@ -23,7 +23,7 @@ Actualment, la hibridació és present en moltes de les eines que utilitzem cada
 En aquest treball analitzo dos exemples d'aquesta hibridació: Silhouette Studio (Business Edition) i Instagram. Tot i que pertanyen a àmbits molt diferents, considero que tots dos són exemples interessants de com el programari ha anat combinant tecnologies i funcionalitats que anteriorment es trobaven separades. 
 
 
-## Redescobrint la hibridació: Cas 1 Silhouette Studio (Business Edition)
+## Redescobrint la hibridació: Cas 1 Silhouette Studio (Business Edition).
 
 
 He escollit Silhouette Studio Business Edition perquè és un programa que faig servir, em resulta molt intuïtiu i em permet fer creacions molt variades. Quan pensem en Silhouette se sol relacionar només amb les màquines de tall, però les possibilitats van més enllà. És un entorn on puc crear dissenys des de zero, dibuixar, modificar imatges, treballar amb textos, colors i capes, i preparar projectes amb finalitats diverses.  
@@ -46,7 +46,7 @@ Si relaciono tot això amb el que explica Manovich sobre la hibridació, crec qu
 
 
 
-## Redescobrint la hibridació: Cas 2 Instagram (Reels) 
+## Redescobrint la hibridació: Cas 2 Instagram (Reels). 
 
 He escollit Instagram perquè és una aplicació que utilitzo habitualment i que ha canviat molt des dels seus inicis. Quan va aparèixer, la seva funció principal era compartir fotografies, aplicar-hi filtres i publicar-les perquè altres persones les poguessin veure i comentar. Actualment, ofereix moltes més possibilitats, especialment pel que fa a la creació i edició de continguts audiovisuals. 
 
