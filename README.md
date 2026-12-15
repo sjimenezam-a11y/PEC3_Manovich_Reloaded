@@ -46,7 +46,7 @@ Si relaciono tot això amb el que explica Manovich sobre la hibridació, crec qu
 
 
 
-## Redescobrint la hibridació: Cas 2 Cas 2. Instagram (Reels) 
+## Redescobrint la hibridació: Cas 2 Instagram (Reels) 
 
 He escollit Instagram perquè és una aplicació que utilitzo habitualment i que ha canviat molt des dels seus inicis. Quan va aparèixer, la seva funció principal era compartir fotografies, aplicar-hi filtres i publicar-les perquè altres persones les poguessin veure i comentar. Actualment, ofereix moltes més possibilitats, especialment pel que fa a la creació i edició de continguts audiovisuals. 
 
