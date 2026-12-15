@@ -34,9 +34,7 @@ Pel que fa al text, a Silhouette Studio puc escriure directament a l'àrea de tr
 
 ![Estil de text i tipografies a Silhouette Studio](https://github.com/sjimenezam-a11y/PEC3_Manovich_Reloaded/blob/main/image%20(3).png)
 
-Una de les coses que més m'agrada és la facilitat amb què puc transformar una imatge. Puc partir d'una fotografia, eliminar-ne el fons, obtenir un PNG i convertir la imatge en traçats vectorials editables. A partir d'aquí, puc modificar formes, eliminar elements que no necessito, canviar colors o combinar capes fins a aconseguir el resultat que busco. Això em permet passar d'una imatge de píxels a un disseny vectorial editable sense canviar de programa.  
-
-<img width="1184" height="777" alt="image" src="https://github.com/user-attachments/assets/67543d66-ac83-4735-a2b8-39867d5deba4" />
+Una de les coses que més m'agrada és la facilitat amb què puc transformar una imatge. Puc partir d'una fotografia, eliminar-ne el fons, obtenir un PNG i convertir la imatge en traçats vectorials editables. A partir d'aquí, puc modificar formes, eliminar elements que no necessito, canviar colors o combinar capes fins a aconseguir el resultat que busco. Això em permet passar d'una imatge de píxels a un disseny vectorial editable sense canviar constantment de programa.  
 
 A més, treballar amb diferents formats d'imatge i disseny (com PNG, JPG, SVG o PDF) fa que els projectes no quedin tancats només en una màquina de tall. Puc aprofitar un mateix disseny per imprimir-lo, dibuixar-lo, aplicar-hi foil o adaptar-lo segons el que necessiti en cada moment, sense començar sempre de zero. També puc combinar diferents tècniques dins d'un mateix projecte, com imprimir amb una impressora convencional o de sublimació, dibuixar amb retoladors, tallar o aplicar efectes decoratius com el foil. A més, puc crear plantilles i puzles, i utilitzar els recursos de la biblioteca, el núvol o la Design Store. 
 
@@ -48,7 +46,7 @@ Si relaciono tot això amb el que explica Manovich sobre la hibridació, crec qu
 
 
 
-## Redescobrint la hibridació: Cas 2. Instagram (Reels) 
+## Redescobrint la hibridació: Cas 2 Cas 2. Instagram (Reels) 
 
 He escollit Instagram perquè és una aplicació que utilitzo habitualment i que ha canviat molt des dels seus inicis. Quan va aparèixer, la seva funció principal era compartir fotografies, aplicar-hi filtres i publicar-les perquè altres persones les poguessin veure i comentar. Actualment, ofereix moltes més possibilitats, especialment pel que fa a la creació i edició de continguts audiovisuals. 
 
@@ -82,14 +80,7 @@ A diferència de Silhouette Studio, on la hibridació està més relacionada amb
 
 ### Referencias y Bibliografía
 
-* Instagram. (2020, 5 d'agost). *Presentamos Instagram Reels: Videos cortos para todos*. Informació sobre Instagram. https://about.instagram.com/es-la/blog/announcements/introducing-instagram-reels-announcement
-* Instagram. (s. f.). *Presentamos Edits: crea videos geniales en tu teléfono*. Edits App. https://edits.instagram.com/es-la/blog/edits/
-* Manovich, L. (2005). *El lenguaje de los nuevos medios de comunicación: la imagen en la era digital*. Paidós.
-* Manovich, L. (2013). *El Software toma el mando*. Editorial UOC.
-
-## Declaració d'ús d'intel·ligència artificial
-
-En la redacció, correcció lingüística en català i maquetació d'aquest apartat del `README.md` s'ha comptat amb l'assistència d'una eina d'intel·ligència artificial com a suport per revisar l'estil, l'estructura i l'organització de les imatges, sota la supervisió i validació final de l'autoria.
+* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
 
 
 ----
