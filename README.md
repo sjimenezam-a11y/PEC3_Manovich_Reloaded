@@ -82,7 +82,7 @@ A diferència de Silhouette Studio, on la hibridació està més relacionada amb
 * Instagram. (2020, 5 d'agost). *Presentamos Instagram Reels: Videos cortos para todos*. Informació sobre Instagram. https://about.instagram.com/es-la/blog/announcements/introducing-instagram-reels-announcement
 * Instagram. (s. f.). *Presentamos Edits: crea videos geniales en tu teléfono*. Edits App. https://edits.instagram.com/es-la/blog/edits/
 * Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC.
-* Silhouette America, Inc. (2024). *Manual de usuario de Silhouette Studio 5.0* (Manual n.º SS-UM-101, 1.ª ed.) [Document PDF]. https://www.silhouetteamerica.com
+* Silhouette America, Inc. (2024). *Manual de usuario de Silhouette Studio 5.0* (Manual n.º SS-UM-101, 1.ª ed.) [Document PDF]. https://www.silhouetteeurope.eu/es/silhouette-studior-business-edition-card
   
 ## Declaració d'ús d'intel·ligència artificial
 
